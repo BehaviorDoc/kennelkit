@@ -121,3 +121,5 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 14px 0; }
 .switch input:checked + span::before { transform: translateX(18px); }
 .kv { display: grid; grid-template-columns: 120px 1fr; gap: 4px 12px; font-size: 14px; }
 .kv dt { color: var(--muted); font-weight: 700; } .kv dd { margin: 0; white-space: pre-line; }
+.btn { white-space: nowrap; }
+@media (max-width: 600px) { .tagline { display: none; } .page { padding: 14px 10px 60px; } .card { padding: 12px; } }

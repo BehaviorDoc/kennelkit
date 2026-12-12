@@ -46,7 +46,7 @@ export default function App() {
       <header className="topbar">
         <div className="topbar-in">
           <div className="brand"><Logo markup={cfg.brand.logo} />{cfg.brand.name}</div>
-          <span className="small" style={{ opacity: 0.8 }}>{cfg.brand.tagline}</span>
+          <span className="small tagline" style={{ opacity: 0.8 }}>{cfg.brand.tagline}</span>
           <span className="spacer" />
           <div className="rolebar" role="tablist" aria-label="View as">
             {roles.map(([r, label]) => <button key={r} className={role === r ? 'on' : ''} onClick={() => { st.setRole(r); setTab(tabs[r][0].id); }}>{label}</button>)}
