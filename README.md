@@ -16,6 +16,8 @@ npm test           # rules engine tests
 SINGLE_FILE=1 npm run build   # one self-contained dist/index.html to share
 ```
 
+Live demo (GitHub Pages, deployed on every push to `main`): https://behaviordoc.github.io/kennelkit/
+
 Open with `?tenant=summit-hounds` to see the second demo skin, or switch it in
 Admin → Settings → Client skin.
 
